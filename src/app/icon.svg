@@ -1,27 +1,21 @@
-<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
-  <defs>
-    <linearGradient id="bg" x1="32" y1="32" x2="480" y2="480" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0E1118"/>
-      <stop offset="1" stop-color="#07090D"/>
-    </linearGradient>
-  </defs>
-
-  <rect x="24" y="24" width="464" height="464" rx="84" fill="url(#bg)"/>
-  <rect x="40" y="40" width="432" height="432" rx="70" stroke="#E7ECF8" stroke-opacity="0.28" stroke-width="2" fill="none"/>
-
-  <g fill="#F7F9FF">
-    <rect x="156" y="128" width="24" height="256"/>
-
-    <rect x="180" y="128" width="120" height="24"/>
-    <rect x="300" y="152" width="24" height="24"/>
-    <rect x="324" y="176" width="24" height="48"/>
-    <rect x="300" y="224" width="24" height="24"/>
-    <rect x="180" y="248" width="120" height="24"/>
-
-    <rect x="228" y="272" width="24" height="24"/>
-    <rect x="252" y="296" width="24" height="24"/>
-    <rect x="276" y="320" width="24" height="24"/>
-    <rect x="300" y="344" width="24" height="24"/>
-    <rect x="324" y="368" width="24" height="24"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="512" height="512" role="img" aria-label="Data-node R monogram logo">
+  <rect width="256" height="256" rx="56" fill="#0B1210"/>
+  <rect x="3" y="3" width="250" height="250" rx="53" fill="none" stroke="#4ADE80" stroke-opacity="0.28" stroke-width="2"/>
+  <g fill="none" stroke="#4ADE80" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="80,192 80,64 140,64 168,92 140,120 80,120"/>
+    <line x1="104" y1="120" x2="176" y2="192"/>
+  </g>
+  <g fill="#4ADE80">
+    <circle cx="80" cy="192" r="13"/>
+    <circle cx="80" cy="64" r="13"/>
+    <circle cx="176" cy="192" r="13"/>
+    <circle cx="104" cy="120" r="9"/>
+  </g>
+  <circle cx="168" cy="92" r="13" fill="#BBF7D0"/>
+  <g fill="#0B1210">
+    <circle cx="80" cy="192" r="4.5"/>
+    <circle cx="80" cy="64" r="4.5"/>
+    <circle cx="176" cy="192" r="4.5"/>
+    <circle cx="168" cy="92" r="4.5"/>
   </g>
 </svg>
