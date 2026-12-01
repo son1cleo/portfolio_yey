@@ -15,8 +15,12 @@ export default function ContactPage() {
     <main id="main-content" className="page-shell max-w-5xl">
       <section className="border-y border-white/15 py-16 sm:py-24">
         <h1 className="font-display text-[clamp(2.75rem,8vw,6rem)] leading-[.95] tracking-[-.03em] text-white">
-          Get in touch
+          Let’s connect
         </h1>
+        <p className="mt-6 max-w-xl text-lg leading-relaxed text-zinc-400">
+          I build personal web projects and edit short videos as I develop my
+          skills. Explore my work or get in touch.
+        </p>
         <a
           href={`mailto:${EMAIL}`}
           className="contact-email mt-8 inline-block min-h-11 break-all font-display text-[clamp(1.75rem,5vw,3.75rem)] leading-tight"
